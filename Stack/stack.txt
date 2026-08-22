@@ -1,10 +1,17 @@
 Linear Data Structure
 
 Stacks and Queue
-- Stack uses: undo, reverse, backtrack, matching, previous
-- Operations: append(), pop()
-- Two ways of creating a list:
-    - List
-    - Class: Real world project
+
+- Stack
+    - Stack uses: undo, reverse, backtrack, matching, previous
+    - Operations: append(), pop()
+    - Two ways of creating a list:
+        - List
+        - Class: Real world project
+
+    - Stack uses LIFO
+
+- Queue
+    - Queue uses FIFO
 
     
