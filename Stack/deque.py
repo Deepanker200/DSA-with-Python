@@ -11,6 +11,7 @@ queue.append("Ravi")
 queue.append("Shyam")
 queue.append("Mohan")
 queue.append("Sita")
+queue.appendleft("Thala")
 print(queue)
 
 #Removing from front
